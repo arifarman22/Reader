@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Reader</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_to_continue">Login to continue</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="welcome_message">Welcome to DIU E-Library</string>
+    <string name="browse_categories">Browse by Categories</string>
+
+    <!-- Category names -->
+    <string name="cse_books">CSE Books</string>
+    <string name="eee_books">EEE Books</string>
+    <string name="civil_books">Civil Books</string>
+    <string name="mechanical_books">Mechanical Books</string>
+    <string name="architecture_books">Architecture Books</string>
+    <string name="bba_books">BBA Books</string>
+</resources>
